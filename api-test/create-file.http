@@ -1,0 +1,9 @@
+POST http://localhost:8080/events
+content-type: application/json
+
+{
+    "name": "TEst two new  second  event",
+    "description": "A second test event",
+    "location" : "A test location",
+    "dateTime": "2026-01-01T15:30:00Z"
+}
